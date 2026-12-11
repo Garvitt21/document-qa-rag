@@ -1,0 +1,14 @@
+[
+  {"q": "How many days of annual leave do employees get?", "answerable": true},
+  {"q": "Can I work from home?", "answerable": true},
+  {"q": "What temperature should the nutrient water be?", "answerable": true},
+  {"q": "What went wrong with the Green line?", "answerable": false},
+  {"q": "How much did energy costs change last year?", "answerable": true},
+  {"q": "What is the dress code at the Lisbon office?", "answerable": false},
+  {"q": "Which wine pairs well with salmon?", "answerable": false},
+  {"q": "What is the capital of Australia?", "answerable": false},
+  {"q": "How do I train a neural network?", "answerable": false},
+  {"q": "What does the company offer for health insurance?", "answerable": false},
+  {"q": "When will contactless payment be available?", "answerable": true},
+  {"q": "What causes root rot?", "answerable": true}
+]

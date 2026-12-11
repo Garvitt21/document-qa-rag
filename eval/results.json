@@ -1,0 +1,143 @@
+{
+  "generator": "extractive",
+  "retrieval": {
+    "keyword": {
+      "top1": 1.0,
+      "top4": 1.0,
+      "n": 16
+    },
+    "semantic": {
+      "top1": 1.0,
+      "top4": 1.0,
+      "n": 16
+    },
+    "hybrid": {
+      "top1": 1.0,
+      "top4": 1.0,
+      "n": 16
+    }
+  },
+  "end_to_end": 0.85,
+  "rows": [
+    {
+      "q": "How many paid vacation days do full-time staff get each year?",
+      "ok": true,
+      "found": true,
+      "answer": "Full-time employees receive 24 days of paid annual leave per calendar year, plus 10 public holidays. [northwind_handbook.pdf p.2] Up to 8 un"
+    },
+    {
+      "q": "What is the maximum number of unused leave days I can roll over?",
+      "ok": true,
+      "found": true,
+      "answer": "Up to 8 unused leave days can be carried over into the next year; anything beyond that expires on 31 March. [northwind_handbook.pdf p.2] Ful"
+    },
+    {
+      "q": "How long is parental leave?",
+      "ok": true,
+      "found": true,
+      "answer": "New parents receive 18 weeks of fully paid parental leave regardless of gender, and the leave can be split into two blocks within the first "
+    },
+    {
+      "q": "How much is the home office stipend for new hires?",
+      "ok": true,
+      "found": true,
+      "answer": "Every new hire gets a laptop of their choice up to 2,200 euros, and a one-time home office stipend of 400 euros. [northwind_handbook.pdf p.3"
+    },
+    {
+      "q": "What is the hotel cap per night in Europe?",
+      "ok": true,
+      "found": true,
+      "answer": "Hotel stays are capped at 140 euros per night in Europe and 110 euros per night in India. [northwind_handbook.pdf p.4] Meals while travellin"
+    },
+    {
+      "q": "Which tool do I use to submit expense claims?",
+      "ok": true,
+      "found": true,
+      "answer": "Expense claims must be submitted within 30 days through the Ledgerly tool and are paid in the next monthly payroll run. [northwind_handbook."
+    },
+    {
+      "q": "What pH range do leafy greens prefer?",
+      "ok": true,
+      "found": true,
+      "answer": "Most leafy greens prefer a solution pH between 5.5 and 6.5. [hydroponics_guide.pdf p.2] Chapter two: nutrients and pH. [hydroponics_guide.pd"
+    },
+    {
+      "q": "What should I add if the pH goes too high?",
+      "ok": true,
+      "found": true,
+      "answer": "If the pH drifts above 6.5, add a few drops of phosphoric acid; if it falls below 5.5, use potassium hydroxide. [hydroponics_guide.pdf p.2] "
+    },
+    {
+      "q": "How many hours of light does lettuce need per day?",
+      "ok": true,
+      "found": true,
+      "answer": "Lettuce needs about 14 hours of light per day, while fruiting plants like tomatoes need 16 hours. [hydroponics_guide.pdf p.3] Chapter three:"
+    },
+    {
+      "q": "Why are the lower leaves of my plant turning yellow?",
+      "ok": true,
+      "found": true,
+      "answer": "Yellow lower leaves usually mean a nitrogen deficiency. [hydroponics_guide.pdf p.4] Brown, slimy roots indicate pythium root rot and the pla"
+    },
+    {
+      "q": "What causes algae in the reservoir?",
+      "ok": true,
+      "found": true,
+      "answer": "Algae growth in the reservoir is caused by light reaching the water, so use opaque containers. [hydroponics_guide.pdf p.4] Replace the whole"
+    },
+    {
+      "q": "How many people rode the network in 2025?",
+      "ok": true,
+      "found": true,
+      "answer": "Metro Transit Authority Annual Report 2025. [transit_annual_report.pdf p.1] The authority carried 48.2 million passengers in 2025, an increa"
+    },
+    {
+      "q": "Which line carries the most riders?",
+      "ok": true,
+      "found": true,
+      "answer": "The Green line extension to Harbour Park opened in September and added five stations. [transit_annual_report.pdf p.2] The Blue line remains "
+    },
+    {
+      "q": "How much did an adult single fare cost after the July increase?",
+      "ok": true,
+      "found": true,
+      "answer": "A single adult fare rose from 2.50 to 2.75 dollars in July. [transit_annual_report.pdf p.3] Fare revenue was 138 million dollars, covering 4"
+    },
+    {
+      "q": "What percentage of operating costs does fare revenue cover?",
+      "ok": true,
+      "found": true,
+      "answer": "Fare revenue was 138 million dollars, covering 44 percent of operating costs. [transit_annual_report.pdf p.3] A single adult fare rose from "
+    },
+    {
+      "q": "How much will the Orange line tunnel cost?",
+      "ok": true,
+      "found": true,
+      "answer": "In 2026 the authority will begin construction of the Orange line tunnel under the river, expected to take five years and cost 1.4 billion do"
+    },
+    {
+      "q": "What is the company's policy on pets in the office?",
+      "ok": false,
+      "found": true,
+      "answer": "Leave policy. [northwind_handbook.pdf p.2] Sick leave is separate and unlimited with a doctor's note after three consecutive days. [northwin"
+    },
+    {
+      "q": "Who is the CEO of Northwind Labs?",
+      "ok": false,
+      "found": true,
+      "answer": "Northwind Labs Employee Handbook. [northwind_handbook.pdf p.1] Northwind Labs was founded in 2014 in Pune and now has 212 employees across t"
+    },
+    {
+      "q": "What is the best fertiliser brand for tomatoes?",
+      "ok": true,
+      "found": false,
+      "answer": "I couldn't find that in your documents."
+    },
+    {
+      "q": "How many bus routes does the authority operate?",
+      "ok": false,
+      "found": true,
+      "answer": "Metro Transit Authority Annual Report 2025. [transit_annual_report.pdf p.1] The authority carried 48.2 million passengers in 2025, an increa"
+    }
+  ]
+}

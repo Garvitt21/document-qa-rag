@@ -9,5 +9,5 @@ CHUNK_WORDS = 110
 CHUNK_OVERLAP = 25
 TOP_K = 4
 RRF_K = 60
-# below this cosine similarity the best chunk is treated as unrelated to the question
-MIN_SIMILARITY = 0.55
+# picked from eval/dev_questions.json (eval/tune_threshold.py); below it the best chunk is treated as unrelated
+MIN_SIMILARITY = 0.58
