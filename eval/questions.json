@@ -1,0 +1,22 @@
+[
+  {"q": "How many paid vacation days do full-time staff get each year?", "doc": "northwind_handbook.pdf", "page": 2, "expect": ["24"]},
+  {"q": "What is the maximum number of unused leave days I can roll over?", "doc": "northwind_handbook.pdf", "page": 2, "expect": ["8"]},
+  {"q": "How long is parental leave?", "doc": "northwind_handbook.pdf", "page": 2, "expect": ["18"]},
+  {"q": "How much is the home office stipend for new hires?", "doc": "northwind_handbook.pdf", "page": 3, "expect": ["400"]},
+  {"q": "What is the hotel cap per night in Europe?", "doc": "northwind_handbook.pdf", "page": 4, "expect": ["140"]},
+  {"q": "Which tool do I use to submit expense claims?", "doc": "northwind_handbook.pdf", "page": 4, "expect": ["Ledgerly"]},
+  {"q": "What pH range do leafy greens prefer?", "doc": "hydroponics_guide.pdf", "page": 2, "expect": ["5.5", "6.5"]},
+  {"q": "What should I add if the pH goes too high?", "doc": "hydroponics_guide.pdf", "page": 2, "expect": ["phosphoric"]},
+  {"q": "How many hours of light does lettuce need per day?", "doc": "hydroponics_guide.pdf", "page": 3, "expect": ["14"]},
+  {"q": "Why are the lower leaves of my plant turning yellow?", "doc": "hydroponics_guide.pdf", "page": 4, "expect": ["nitrogen"]},
+  {"q": "What causes algae in the reservoir?", "doc": "hydroponics_guide.pdf", "page": 4, "expect": ["light"]},
+  {"q": "How many people rode the network in 2025?", "doc": "transit_annual_report.pdf", "page": 1, "expect": ["48.2"]},
+  {"q": "Which line carries the most riders?", "doc": "transit_annual_report.pdf", "page": 2, "expect": ["Blue"]},
+  {"q": "How much did an adult single fare cost after the July increase?", "doc": "transit_annual_report.pdf", "page": 3, "expect": ["2.75"]},
+  {"q": "What percentage of operating costs does fare revenue cover?", "doc": "transit_annual_report.pdf", "page": 3, "expect": ["44"]},
+  {"q": "How much will the Orange line tunnel cost?", "doc": "transit_annual_report.pdf", "page": 4, "expect": ["1.4"]},
+  {"q": "What is the company's policy on pets in the office?", "doc": null, "page": null, "expect": []},
+  {"q": "Who is the CEO of Northwind Labs?", "doc": null, "page": null, "expect": []},
+  {"q": "What is the best fertiliser brand for tomatoes?", "doc": null, "page": null, "expect": []},
+  {"q": "How many bus routes does the authority operate?", "doc": null, "page": null, "expect": []}
+]
