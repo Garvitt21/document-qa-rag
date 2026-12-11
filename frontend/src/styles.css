@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f6f6f4; color: #222; }
+.layout { display: flex; height: 100vh; }
+.sidebar { width: 260px; background: #fff; border-right: 1px solid #ddd; padding: 16px; overflow-y: auto; }
+.sidebar h2 { font-size: 15px; margin: 0 0 12px; }
+.upload { display: block; text-align: center; padding: 8px; border: 1px dashed #888; border-radius: 6px; cursor: pointer; font-size: 14px; }
+.upload:hover { background: #f0f0ee; }
+.sidebar ul { list-style: none; padding: 0; margin: 14px 0; }
+.sidebar li { display: flex; align-items: center; gap: 6px; padding: 6px 0; font-size: 13px; border-bottom: 1px solid #eee; }
+.sidebar li span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sidebar li small { color: #888; }
+.sidebar li button { border: none; background: none; cursor: pointer; font-size: 16px; color: #999; }
+.hint { color: #888; font-size: 13px; }
+.error { color: #b3261e; font-size: 13px; }
+.chat { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.messages { flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.msg { max-width: 640px; padding: 10px 14px; border-radius: 10px; line-height: 1.45; }
+.msg p { margin: 0; }
+.msg.user { align-self: flex-end; background: #2b5fd9; color: #fff; }
+.msg.bot { align-self: flex-start; background: #fff; border: 1px solid #ddd; }
+.msg.notfound { background: #fff8e6; border-color: #e8d49a; }
+details { margin-top: 8px; font-size: 13px; }
+summary { cursor: pointer; color: #555; }
+.source { margin-top: 6px; padding: 6px 8px; background: #f4f4f2; border-radius: 6px; display: flex; flex-direction: column; gap: 2px; }
+.source span { color: #666; }
+form { display: flex; gap: 8px; padding: 14px 20px; border-top: 1px solid #ddd; background: #fff; }
+form input { flex: 1; padding: 10px 12px; border: 1px solid #bbb; border-radius: 6px; font-size: 15px; }
+form button { padding: 0 18px; border: none; border-radius: 6px; background: #2b5fd9; color: #fff; cursor: pointer; }
+form button:disabled { opacity: 0.5; cursor: default; }
